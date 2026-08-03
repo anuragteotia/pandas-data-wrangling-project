@@ -1,7 +1,7 @@
-# Data Cleaning with Pandas — Week 3 Assignment
+# Data Cleaning with Pandas
 
 ## 📌 Overview
-This project is part of my Data Analytics internship (Week 3: Python & Data Wrangling). The task was to clean a messy real-world-style dataset using Python and Pandas — handling missing values, filtering rows, and creating new derived columns.
+This project is part of my Data Analytics learning(Python & Data Wrangling). The task was to clean a messy real-world-style dataset using Python and Pandas — handling missing values, filtering rows, and creating new derived columns.
 
 ## 📂 Files
 | File | Description |
